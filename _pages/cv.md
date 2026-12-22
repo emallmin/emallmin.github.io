@@ -45,6 +45,8 @@ I took part in refactoring a regular group meeting for the statistical physics g
 Courses: Linear Algebra and Several Variable Calculus, Thermodynamics, Statistical Mechanics, Statistical Physics (Honours), Advanced Statistical Physics (Honours)
 
 **Conference participation (selection)**
+- *May-June 2026 (3 weeks)* Coarse-graining Microbial Ecology - from Genes to Physiological Strategies to Communities across Environments, Program at Kavli Institute for Theoretical Phyics (KITP), Santa Barabra, California
+- *January 2026* The Arctic Meeting for Adaptive Mechanisms in Biological Systems, Absiko, Sweden. Invided talk: Modelling the dynamics of species-rich communities
 - *July 2025:* STATPHYS29, Florence, Italy. Contributed talk: "How fluctuating growth rates make species-rich communities uneven"
 - *July 2024:* Mathematical Modeling in Ecology and Evolution (MMEE24), Vienna, Austria. Invited talk, Macroecology session: "Turnover of rare and abundant species due to unstructured ecological differences"
 - *Feb 2024:* Modeling on Ecology and Evolution Workshop, Inha, Korea. Invited talk: "A statistical physics perspective on rare and abundant species", 
