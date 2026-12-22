@@ -28,9 +28,9 @@ First semester 2016 at the National University of Singapore
 
 ## Professional activities
 
-*2024 and forward*  
+*yearly from 2024*  
 **Co-organizer & Lecturer: "INTP Spring/Summer School on Mathematical Theory in Community Ecology"**, Surba, France  
-This school, initiated and hosted by the *Institut Natura e Teoria Pirenèus (INTP)*, offers an overview of community ecology for interdisciplinary theoreticians from Master's level and up. The lecture materials have been crafted in a collaborative fashion by our team of researchers working on both sides of the interface between physics and community ecology, with the aim to unify and synthesize perspectives. The first edition of the school was held in May 2025 ([programme](https://intp.science/en/content/2025-intp-spring-school-community-ecology)) with the second edition planned for July 2026.
+This school, initiated and hosted by the *Institut Natura e Teoria Pirenèus (INTP)*, offers an overview of community ecology for interdisciplinary theoreticians from Master's level and up. The lecture materials have been crafted in a collaborative fashion by our team of researchers working on both sides of the interface between physics and community ecology, with the aim to unify and synthesize perspectives. The first public edition was held in [May 2025](https://intp.science/en/content/2025-intp-spring-school-community-ecology); the second in [July 2026](https://intp.science/en/summer26.html); the third will take place in [May 2027](https://intp.science/en/spring27.html)
 
 *July 2023*  
 **Principal organizer: "Microbial community ecology: bridging theory and observations"**, MPI Plön, Germany  
@@ -50,5 +50,5 @@ Courses: Linear Algebra and Several Variable Calculus, Thermodynamics, Statistic
 - *Feb 2024:* Modeling on Ecology and Evolution Workshop, Inha, Korea. Invited talk: "A statistical physics perspective on rare and abundant species", 
 - *Aug 2023:* STATPHYS28, Tokyo, Japan. Contributed talk: "Chaotic species abundance turnover in a strongly interacting ecosystem"
 
-**Peer reviewer** for Science; PNAS; J. Theor. Biol.; Phys. Rev. Lett.; PLOS Comp. Biol.; PLOS Complex Systems; J. Phys.: Complexity; J. Phys A; J. Stat. Mech.; Soft Matter
+**Peer reviewer** for PNAS; Science; Phys. Rev. Lett.; PRX Life; J. Theor. Biol.; PLOS Comp. Biol.; PLOS Complex Systems; J. Phys.: Complexity; J. Phys A; J. Stat. Mech.; Soft Matter
 

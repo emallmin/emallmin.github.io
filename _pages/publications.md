@@ -36,3 +36,28 @@ All my published works are freely available, either through journal open access 
 0. **Construction of equilibrium distributions from simulation of nonequilibrium processes with feedback control**
     My 2017 Master's Thesis at the Royal Institute of Technology, Stockholm ([pdf](https://www.diva-portal.org/smash/get/diva2:1115126/FULLTEXT01.pdf))
 {: reversed="reversed"}
+
+<!-- https://doi.org/10.1111/ele.70333
+https://doi.org/10.1073/pnas.2312822121
+https://doi.org/10.1007/s12080-022-00547-9
+https://doi.org/10.1088/1751-8121/ac039a
+https://doi.org/10.1088/1742-5468/abd30e
+https://doi.org/10.1103/PhysRevE.101.022130
+https://doi.org/10.1088/1751-8121/ab4349
+https://doi.org/10.1088/1742-5468/aaf631
+
+doi: [10.1111/ele.70333](https://doi.org/10.1111/ele.70333)
+
+doi: [10.1073/pnas.2312822121](https://doi.org/10.1073/pnas.2312822121)
+
+doi: [10.1007/s12080-022-00547-9](https://doi.org/10.1007/s12080-022-00547-9)
+
+doi: [10.1088/1751-8121/ac039a](https://doi.org/10.1088/1751-8121/ac039a)
+
+doi: [10.1088/1742-5468/abd30e](https://doi.org/10.1088/1742-5468/abd30e)
+
+doi: [10.1103/PhysRevE.101.022130](https://doi.org/10.1103/PhysRevE.101.022130)
+
+doi: [10.1088/1751-8121/ab4349](https://doi.org/10.1088/1751-8121/ab4349)
+
+doi: [10.1088/1742-5468/aaf631](https://doi.org/10.1088/1742-5468/aaf631) -->
